@@ -16,13 +16,13 @@
 
 ## Projets personnels
 
-### 🤖 [GIGATRON](https://github.com/Alimdrr/gigatron) : plateforme d'agents IA
-Plusieurs agents IA se partagent le travail (recherche, sites web, images, vidéos), avec des règles de validation avant les actions sensibles et un journal d'audit.
-*Python · SQLite · application web* · **Code privé, présentation publique**
+### 🤖 [Al-Firdaws](https://github.com/Alimdrr/al-firdaws) : application de bureau pour agents IA
+Application Windows en développement : plusieurs agents IA se partagent le travail (recherche, sites web, images, vidéos), avec des règles de validation avant les actions sensibles et un journal d'audit.
+*Python · SQLite · application de bureau* · **Code privé, présentation publique**
 
-### 🌸 [Sakura Night](https://github.com/Alimdrr/sakura-night) : fond d'écran animé et thème Chrome
-Un cerisier japonais entièrement dessiné avec des caractères, animé en temps réel dans le navigateur.
-*JavaScript · WebGL2 · extension Chrome*
+### 🌸 [Sakura Night](https://github.com/Alimdrr/sakura-night) : thème complet pour Windows, Chrome et plus
+Un cerisier japonais entièrement dessiné avec des caractères, animé en temps réel, et un thème assorti pour Windows 11, Chrome, le terminal, ChatGPT et Claude.
+*JavaScript · WebGL2 · extension Chrome · C#*
 
 ## Ma façon d'utiliser l'IA
 
