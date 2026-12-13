@@ -1,8 +1,6 @@
 # Bonjour, je suis Ali Lahnin 👋
 
-Étudiant en **2ᵉ année de BUT Réseaux et Télécommunications** à l'IUT d'Auxerre, je m'intéresse aux réseaux, aux systèmes et à l'automatisation.
-
-🔎 **Je recherche un stage de 10 semaines à partir du 12 avril 2027** en réseaux, systèmes ou informatique industrielle.
+Étudiant en **1ʳᵉ année de BUT Réseaux et Télécommunications** à l'IUT d'Auxerre, je m'intéresse aux réseaux, aux systèmes et à l'automatisation.
 
 ## Compétences
 
