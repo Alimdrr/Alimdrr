@@ -1,6 +1,6 @@
 # Bonjour, je suis Ali Lahnin 👋
 
-Étudiant en **1ʳᵉ année de BUT Réseaux et Télécommunications** à l'IUT d'Auxerre, je m'intéresse aux réseaux, aux systèmes et à l'automatisation.
+Étudiant en **1ʳᵉ année de BUT Réseaux et Télécommunications** à l'IUT d'Auxerre, je m'intéresse aux réseaux, aux systèmes et à l'automatisation. Je parle **couramment anglais**.
 
 ## Compétences
 
